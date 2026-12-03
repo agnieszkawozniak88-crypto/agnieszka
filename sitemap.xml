@@ -13,4 +13,20 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://aslcoaching.pl/en/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://aslcoaching.pl/" />
   </url>
+  <url><loc>https://aslcoaching.pl/#home</loc></url>
+  <url><loc>https://aslcoaching.pl/#o-mnie</loc></url>
+  <url><loc>https://aslcoaching.pl/#w-czym-pomagam</loc></url>
+  <url><loc>https://aslcoaching.pl/#rezultaty</loc></url>
+  <url><loc>https://aslcoaching.pl/#opinie</loc></url>
+  <url><loc>https://aslcoaching.pl/#pakiety</loc></url>
+  <url><loc>https://aslcoaching.pl/#jak-pracuje</loc></url>
+  <url><loc>https://aslcoaching.pl/#kontakt</loc></url>
+  <url><loc>https://aslcoaching.pl/en/#home</loc></url>
+  <url><loc>https://aslcoaching.pl/en/#o-mnie</loc></url>
+  <url><loc>https://aslcoaching.pl/en/#w-czym-pomagam</loc></url>
+  <url><loc>https://aslcoaching.pl/en/#rezultaty</loc></url>
+  <url><loc>https://aslcoaching.pl/en/#opinie</loc></url>
+  <url><loc>https://aslcoaching.pl/en/#pakiety</loc></url>
+  <url><loc>https://aslcoaching.pl/en/#jak-pracuje</loc></url>
+  <url><loc>https://aslcoaching.pl/en/#kontakt</loc></url>
 </urlset>
